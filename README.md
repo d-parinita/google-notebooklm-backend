@@ -3,7 +3,7 @@
 This is the **backend service** for the Google NotebookLM Clone.  
 It handles **PDF uploads, text extraction, embedding generation, and AI-powered Q&A**.  
 
-The backend is built with **Node.js + Express**, uses **Multer** for file uploads, and integrates with **OpenAI API**.
+The backend is built with **Node.js + Express**, uses **PDF parse** for file uploads, and integrates with **OpenAI API**.
 
 ---
 
